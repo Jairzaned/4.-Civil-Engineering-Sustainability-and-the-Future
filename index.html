@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Civil Engineering Sustainability & The Future</title>
+    
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Load Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Load FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Configure Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            900: '#14532d',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar for a polished look */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+        
+        /* Utility classes for interactivity */
+        .tab-content { display: none; animation: fadeIn 0.3s ease-in-out; }
+        .tab-content.active { display: block; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased leading-relaxed">
+
+    <header class="relative bg-brand-900 text-white overflow-hidden">
+        <div class="absolute inset-0 opacity-20 bg-[url('https://placehold.co/1920x600/14532d/ffffff?text=Background+Pattern')] bg-cover bg-center mix-blend-overlay"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+            <h1 class="text-4xl md:text-5xl font-bold tracking-tight mb-4">Civil Engineering Sustainability <br/><span class="text-brand-500">and the Future</span></h1>
+            <p class="text-xl max-w-3xl text-brand-100 font-light">
+                Engineers are problem solvers. Discover how civil engineering impacts sustainable development across the entire chain of modern production, consumption, and environmental restoration.
+            </p>
+        </div>
+    </header>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex flex-col lg:flex-row gap-12">
+        
+        <!-- Sidebar Navigation -->
+        <aside class="lg:w-1/4 flex-shrink-0">
+            <div class="sticky top-8 bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                <h3 class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4">Contents</h3>
+                <nav class="space-y-2">
+                    <a href="#intro" class="block px-3 py-2 rounded-lg hover:bg-brand-50 hover:text-brand-700 transition-colors text-slate-600 font-medium">Introduction</a>
+                    <a href="#what-is-sd" class="block px-3 py-2 rounded-lg hover:bg-brand-50 hover:text-brand-700 transition-colors text-slate-600 font-medium">What is Sustainable Development?</a>
+                    <a href="#engineering-roles" class="block px-3 py-2 rounded-lg hover:bg-brand-50 hover:text-brand-700 transition-colors text-slate-600 font-medium">Engineering for Sustainability</a>
+                    <a href="#progress" class="block px-3 py-2 rounded-lg hover:bg-brand-50 hover:text-brand-700 transition-colors text-slate-600 font-medium">Engineering Progress</a>
+                    <a href="#future-goals" class="block px-3 py-2 rounded-lg hover:bg-brand-50 hover:text-brand-700 transition-colors text-slate-600 font-medium">Future Goals</a>
+                </nav>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="lg:w-3/4 space-y-16">
+            
+            <!-- Intro Section -->
+            <section id="intro" class="scroll-mt-8">
+                <div class="prose prose-slate max-w-none">
+                    <p class="text-lg">
+                        Engineers play a crucial role in creating the world's infrastructure. By applying knowledge and experience, they build projects that meet human needs and clean up environmental problems. Because they work along the entire chain of modern production and consumption, their methods significantly impact sustainable development.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Section A: What is Sustainable Development? -->
+            <section id="what-is-sd" class="scroll-mt-8 bg-white p-8 rounded-3xl shadow-sm border border-slate-100">
+                <h2 class="text-3xl font-bold text-slate-900 mb-6 border-b border-slate-100 pb-4">A. What is Sustainable Development?</h2>
+                
+                <div class="grid md:grid-cols-2 gap-8 items-center mb-8">
+                    <div>
+                        <p class="mb-4">
+                            First proposed by the World Commission on Environment and Development (WCED) in its 1987 report <em>Our Common Future</em>:
+                        </p>
+                        <blockquote class="border-l-4 border-brand-500 pl-4 italic text-xl text-slate-700 my-6">
+                            "Meeting the needs of the present without compromising the ability of future generations to meet their own needs."
+                        </blockquote>
+                        <p>
+                            To an engineer, a sustainable system is in equilibrium or changes slowly at a tolerable rate, much like <strong>natural ecosystems</strong>. Natural ecosystems consist of nearly closed loops that change slowly (e.g., the food cycle).
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 text-center shadow-inner">
+                        <img src="https://placehold.co/600x400/10b981/ffffff?text=Figure+1:+Closed-Loop\nEcosystem+Model" alt="Closed-loop Ecosystem Model" class="rounded-lg mb-2 mx-auto w-full h-auto object-cover">
+                        <span class="text-sm text-slate-500 font-medium">Fig 1. Mimicking nature through closed-loop human ecosystems.</span>
+                    </div>
+                </div>
+
+                <div class="bg-brand-50 p-6 rounded-2xl border border-brand-100">
+                    <h4 class="font-semibold text-brand-900 mb-3"><i class="fa-solid fa-recycle mr-2"></i>The Closed-Loop Approach in Engineering</h4>
+                    <ul class="space-y-2 text-brand-800 list-disc list-inside">
+                        <li><strong>Reduce waste:</strong> Develop, process, and transport resources in closed-loop systems.</li>
+                        <li><strong>Harvest sustainably:</strong> Keep use of renewable resources within nature's limits.</li>
+                        <li><strong>Preserve resources:</strong> Design products for reuse and recycling; process efficiently.</li>
+                        <li><strong>Minimize transport impact:</strong> Use efficient pipelines, rails, and ships with minimal land use impact.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Section B: Engineering for Sustainable Development -->
+            <section id="engineering-roles" class="scroll-mt-8">
+                <h2 class="text-3xl font-bold text-slate-900 mb-6">B. Engineering for Sustainable Development</h2>
+                <p class="text-slate-600 mb-8">
+                    There are approximately 15 million engineers worldwide. They design projects to meet basic human needs and solve environmental problems. Explore their specific roles across different sectors below.
+                </p>
+
+                <!-- Interactive Tabs for Sectors -->
+                <div class="bg-white rounded-3xl shadow-sm border border-slate-100 overflow-hidden">
+                    <!-- Tab Headers -->
+                    <div class="flex flex-wrap border-b border-slate-200 bg-slate-50" id="sector-tabs">
+                        <button class="tab-btn active px-6 py-4 text-sm font-semibold text-brand-600 border-b-2 border-brand-500 hover:bg-slate-100 transition-colors" data-target="sector-resource">Resource & Processing</button>
+                        <button class="tab-btn px-6 py-4 text-sm font-medium text-slate-500 border-b-2 border-transparent hover:text-slate-700 hover:bg-slate-100 transition-colors" data-target="sector-transport">Transportation</button>
+                        <button class="tab-btn px-6 py-4 text-sm font-medium text-slate-500 border-b-2 border-transparent hover:text-slate-700 hover:bg-slate-100 transition-colors" data-target="sector-needs">Consumer Needs</button>
+                        <button class="tab-btn px-6 py-4 text-sm font-medium text-slate-500 border-b-2 border-transparent hover:text-slate-700 hover:bg-slate-100 transition-colors" data-target="sector-recovery">Recovery & Energy</button>
+                    </div>
+
+                    <!-- Tab Contents -->
+                    <div class="p-6 md:p-8">
+                        
+                        <!-- Sector 1 -->
+                        <div id="sector-resource" class="tab-content active">
+                            <div class="flex flex-col md:flex-row gap-8">
+                                <div class="flex-1">
+                                    <h3 class="text-xl font-bold mb-4 text-slate-800"><i class="fa-solid fa-gem text-brand-500 mr-2"></i>Resource Extraction & Processing</h3>
+                                    <p class="mb-4 text-slate-600">Engineers develop natural resources while minimizing waste and shifting from toxic to eco-friendly processes.</p>
+                                    <ul class="space-y-2 text-sm text-slate-700">
+                                        <li><i class="fa-solid fa-check text-green-500 mr-2"></i> Evaluating mineral deposits and planning mining operations safely.</li>
+                                        <li><i class="fa-solid fa-check text-green-500 mr-2"></i> Water resource planning (dams, irrigation, wells).</li>
+                                        <li><i class="fa-solid fa-check text-green-500 mr-2"></i> Creating "Eco Parks" (industrial ecology) where one industry's waste is another's raw material.</li>
+                                        <li><i class="fa-solid fa-check text-green-500 mr-2"></i> Developing instruments to measure and monitor pollution.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Sector 2 -->
+                        <div id="sector-transport" class="tab-content">
+                            <div class="flex flex-col md:flex-row gap-8">
+                                <div class="flex-1">
+                                    <h3 class="text-xl font-bold mb-4 text-slate-800"><i class="fa-solid fa-train text-brand-500 mr-2"></i>Transportation Infrastructure</h3>
+                                    <p class="mb-4 text-slate-600">Transportation heavily impacts pollution. Engineers are redesigning systems to be highly efficient.</p>
+                                    <ul class="space-y-2 text-sm text-slate-700 mb-6">
+                                        <li><i class="fa-solid fa-arrow-right text-brand-400 mr-2"></i> Designing all-weather roads, high-speed rails, and efficient pipelines.</li>
+                                        <li><i class="fa-solid fa-arrow-right text-brand-400 mr-2"></i> Creating more energy-efficient vehicles and air traffic systems.</li>
+                                        <li><i class="fa-solid fa-arrow-right text-brand-400 mr-2"></i> Encouraging sound urban planning with less sprawl.</li>
+                                        <li><i class="fa-solid fa-arrow-right text-brand-400 mr-2"></i> Constructing longer-life facilities to reduce maintenance costs.</li>
+                                    </ul>
+                                </div>
+                                <div class="w-full md:w-1/3">
+                                    <img src="https://placehold.co/400x300/0ea5e9/ffffff?text=Fig+2:+Smart\nTransportation" alt="Sustainable Transport" class="rounded-xl shadow-sm w-full">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Sector 3 -->
+                        <div id="sector-needs" class="tab-content">
+                            <div class="flex flex-col gap-4">
+                                <h3 class="text-xl font-bold mb-2 text-slate-800"><i class="fa-solid fa-city text-brand-500 mr-2"></i>Meeting Consumer Needs in Mega-Cities</h3>
+                                <p class="text-slate-600">By 2020, the population is estimated to reach 8 billion, with most growth in "mega-cities" in developing nations. Engineering roles include:</p>
+                                <div class="grid sm:grid-cols-2 gap-4 mt-4">
+                                    <div class="bg-slate-50 p-4 rounded-lg border border-slate-100">
+                                        <i class="fa-solid fa-house-chimney text-lg text-slate-400 mb-2"></i>
+                                        <h4 class="font-semibold text-slate-800">Infrastructure</h4>
+                                        <p class="text-sm text-slate-600 mt-1">Designing housing, commercial buildings, utility lines, and public transport to minimize environmental impact.</p>
+                                    </div>
+                                    <div class="bg-slate-50 p-4 rounded-lg border border-slate-100">
+                                        <i class="fa-solid fa-faucet-drip text-lg text-slate-400 mb-2"></i>
+                                        <h4 class="font-semibold text-slate-800">Water & Waste</h4>
+                                        <p class="text-sm text-slate-600 mt-1">Providing potable water treatment and high-quality liquid/solid waste management.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Sector 4 -->
+                        <div id="sector-recovery" class="tab-content">
+                            <div class="grid md:grid-cols-2 gap-8">
+                                <div>
+                                    <h3 class="text-xl font-bold mb-4 text-slate-800"><i class="fa-solid fa-recycle text-brand-500 mr-2"></i>Resource Recovery & Restoration</h3>
+                                    <p class="text-sm text-slate-600 mb-4">Humans produce billions of tons of materials. We must redesign activities to reuse raw materials.</p>
+                                    <ul class="space-y-2 text-sm text-slate-700">
+                                        <li>- Improving domestic waste recycling.</li>
+                                        <li>- Reusing construction materials (concrete, asphalt).</li>
+                                        <li>- Reclaiming old mines and industrial waste sites.</li>
+                                        <li>- Restoring ecology of wetlands and eroded farmlands.</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold mb-4 text-slate-800"><i class="fa-solid fa-bolt text-brand-500 mr-2"></i>Energy Production & Use</h3>
+                                    <p class="text-sm text-slate-600 mb-4">We consume far more energy today. Engineers are tasked with reducing usage and finding cleaner sources.</p>
+                                    <ul class="space-y-2 text-sm text-slate-700">
+                                        <li>- Expanding renewable energy (solar, wind, geothermal).</li>
+                                        <li>- Designing energy-efficient buildings and industrial processes.</li>
+                                        <li>- Utilizing superconductors for power distribution.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section C: Engineering Progress -->
+            <section id="progress" class="scroll-mt-8">
+                <h2 class="text-3xl font-bold text-slate-900 mb-6 border-b border-slate-100 pb-4">C. Engineering Progress (Post-1992 Rio Summit)</h2>
+                <p class="text-slate-600 mb-6">Since the 1992 United Nations Conference on Environment and Development (Agenda 21), progress has been made globally by engineering organizations.</p>
+
+                <div class="space-y-4">
+                    <!-- Progress Item 1 -->
+                    <div class="group border border-slate-200 rounded-2xl overflow-hidden hover:border-brand-300 transition-colors">
+                        <div class="bg-white p-5 flex items-start gap-4">
+                            <div class="bg-brand-100 text-brand-600 w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 text-xl">
+                                <i class="fa-solid fa-globe"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg text-slate-800">Global Organizations & WEPSD</h3>
+                                <p class="text-slate-600 mt-1">Creation of the World Engineering Partnership for Sustainable Development (WEPSD). Organizations like WFEO and FIDIC developed environmental policies, Arusha Declaration, and ethical guidelines.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Progress Item 2 -->
+                    <div class="group border border-slate-200 rounded-2xl overflow-hidden hover:border-brand-300 transition-colors">
+                        <div class="bg-white p-5 flex items-start gap-4">
+                            <div class="bg-brand-100 text-brand-600 w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 text-xl">
+                                <i class="fa-solid fa-leaf"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg text-slate-800">Earth Charter & Joint Programs</h3>
+                                <p class="text-slate-600 mt-1">Engineers provided a technological perspective to the Earth Charter. Partnered with the World Bank, UNDP, and GEF on projects like reusing municipal organic wastes for agriculture and protecting water resources.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Progress Item 3 -->
+                    <div class="group border border-slate-200 rounded-2xl overflow-hidden hover:border-brand-300 transition-colors">
+                        <div class="bg-white p-5 flex items-start gap-4">
+                            <div class="bg-brand-100 text-brand-600 w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 text-xl">
+                                <i class="fa-solid fa-network-wired"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg text-slate-800">Computers, Communication & Education</h3>
+                                <p class="text-slate-600 mt-1">Major breakthroughs in networking allowed sharing of sustainable technologies. Universities integrated sustainability into curricula (e.g., ABET Engineering Criteria 2000 requiring sustainability literacy).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section D: Future Goals -->
+            <section id="future-goals" class="scroll-mt-8 bg-slate-900 text-white p-8 md:p-10 rounded-3xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 opacity-10 pointer-events-none transform translate-x-1/4 -translate-y-1/4">
+                    <i class="fa-solid fa-compass fa-10x"></i>
+                </div>
+                
+                <h2 class="text-3xl font-bold mb-2 relative z-10">D. Future Goals</h2>
+                <p class="text-slate-300 mb-8 max-w-2xl relative z-10">To make a larger impact in the next 20 years, the engineering profession must focus on these critical areas:</p>
+
+                <div class="grid sm:grid-cols-2 gap-6 relative z-10">
+                    <div class="bg-slate-800/50 p-5 rounded-xl border border-slate-700 hover:bg-slate-800 transition-colors">
+                        <h4 class="font-bold text-brand-400 mb-2">1. Share Information Globally</h4>
+                        <p class="text-sm text-slate-300">Overcome language and tech barriers to provide engineers in developing countries with the info needed to meet basic human needs (e.g., Virtual Engineering Libraries).</p>
+                    </div>
+                    <div class="bg-slate-800/50 p-5 rounded-xl border border-slate-700 hover:bg-slate-800 transition-colors">
+                        <h4 class="font-bold text-brand-400 mb-2">2. Environmental Generalists</h4>
+                        <p class="text-sm text-slate-300">Train ~25% of engineers to be "renaissance engineers" combining technical skills with economics, law, and environmental science for leadership roles.</p>
+                    </div>
+                    <div class="bg-slate-800/50 p-5 rounded-xl border border-slate-700 hover:bg-slate-800 transition-colors">
+                        <h4 class="font-bold text-brand-400 mb-2">3. Engage in Decision-Making</h4>
+                        <p class="text-sm text-slate-300">Move beyond just technical planning. Involve stakeholders early, participate in public hearings, and resolve controversies to prevent project cancellations.</p>
+                    </div>
+                    <div class="bg-slate-800/50 p-5 rounded-xl border border-slate-700 hover:bg-slate-800 transition-colors">
+                        <h4 class="font-bold text-brand-400 mb-2">4. Full Life-Cycle Accounting</h4>
+                        <p class="text-sm text-slate-300">Improve environmental impact studies. Start studies sooner, continue monitoring after construction, and factor in direct/indirect environmental costs over the project's life.</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 mt-12 py-8 text-center text-slate-500 text-sm">
+        <p>Interactive summary based on <em>"4. Civil Engineering Sustainability and the Future.pdf"</em></p>
+    </footer>
+
+    <script>
+        // Tab switching logic for Section B
+        document.addEventListener('DOMContentLoaded', () => {
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            const tabContents = document.querySelectorAll('.tab-content');
+
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Remove active classes
+                    tabBtns.forEach(b => {
+                        b.classList.remove('active', 'text-brand-600', 'border-brand-500');
+                        b.classList.add('text-slate-500', 'border-transparent');
+                    });
+                    tabContents.forEach(c => c.classList.remove('active'));
+
+                    // Add active class to clicked
+                    btn.classList.add('active', 'text-brand-600', 'border-brand-500');
+                    btn.classList.remove('text-slate-500', 'border-transparent');
+                    
+                    const targetId = btn.getAttribute('data-target');
+                    document.getElementById(targetId).classList.add('active');
+                });
+            });
+
+            // Highlight active navigation link based on scroll position
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('aside nav a');
+
+            window.addEventListener('scroll', () => {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    if (scrollY >= (sectionTop - 150)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('bg-brand-50', 'text-brand-700');
+                    if (link.getAttribute('href').includes(current)) {
+                        link.classList.add('bg-brand-50', 'text-brand-700');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
